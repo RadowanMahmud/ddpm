@@ -1,0 +1,6 @@
+intended \ predicted,airplane,bicycle,boat,car,motorbike,accuracy
+airplane,94,0,0,0,0,1.0000
+bicycle,2,41,1,0,1,0.9111
+boat,4,1,33,1,0,0.8462
+car,1,0,0,58,1,0.9667
+motorbike,0,4,0,1,64,0.9275

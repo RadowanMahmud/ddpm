@@ -1,0 +1,6 @@
+category,generated_count,generated_share,training_share,mean_confidence,confident_share
+airplane,689,0.3445,0.3068,0.9874,0.3435
+bicycle,348,0.1740,0.1453,0.9699,0.1725
+boat,303,0.1515,0.1274,0.9504,0.1495
+car,277,0.1385,0.1956,0.9731,0.1370
+motorbike,383,0.1915,0.2248,0.9869,0.1910

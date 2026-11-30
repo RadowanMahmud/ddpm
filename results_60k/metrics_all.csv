@@ -1,0 +1,8 @@
+mode,category,real_count,generated_count,fid,kid,kid_std,inception_score,inception_score_std,kid_subset_size
+unconditional,overall,1539,1539,36.292,0.00716,0.00335,5.414,0.293,100
+conditional,overall,1539,1539,28.553,0.00327,0.00192,5.536,0.311,100
+conditional,airplane,472,472,35.434,0.00225,0.00134,2.152,0.145,100
+conditional,bicycle,224,224,111.399,0.02761,0.00544,3.021,0.315,100
+conditional,boat,196,196,70.831,0.00752,0.00255,3.250,0.518,100
+conditional,car,301,301,63.647,0.00838,0.00188,2.625,0.375,100
+conditional,motorbike,346,346,50.188,0.00612,0.00229,2.475,0.297,100

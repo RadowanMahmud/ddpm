@@ -1,0 +1,2 @@
+group,generated_count,gen_nn_mean,gen_nn_median,gen_nn_min,test_nn_mean,test_nn_median,test_nn_min,share_closer_than_any_test,gen_pairwise,train_pairwise
+overall,2000,0.1152,0.1143,0.0253,0.1566,0.1620,0.0587,0.0675,0.2562,0.2839

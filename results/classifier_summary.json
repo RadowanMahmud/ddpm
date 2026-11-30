@@ -1,0 +1,48 @@
+{
+  "unconditional": {
+    "count": 2000,
+    "category_share": {
+      "airplane": 0.34450000524520874,
+      "bicycle": 0.17399999499320984,
+      "boat": 0.15150000154972076,
+      "car": 0.13850000500679016,
+      "motorbike": 0.1914999932050705
+    },
+    "training_share": {
+      "airplane": 0.3068181872367859,
+      "bicycle": 0.14529220759868622,
+      "boat": 0.12743505835533142,
+      "car": 0.19561688601970673,
+      "motorbike": 0.22483766078948975
+    },
+    "normalised_entropy": 0.9615922570228577,
+    "total_variation_to_training": 0.09045454859733582,
+    "mean_confidence": 0.9766643047332764,
+    "low_confidence_share": 0.006500000134110451
+  },
+  "conditional": {
+    "count": 2500,
+    "accuracy": 0.9847999811172485,
+    "per_class_accuracy": {
+      "airplane": 1.0,
+      "bicycle": 0.9879999756813049,
+      "boat": 1.0,
+      "car": 0.9520000219345093,
+      "motorbike": 0.984000027179718
+    },
+    "mean_intended_probability": 0.9799711108207703,
+    "mean_confidence": 0.9897866249084473,
+    "low_confidence_share": 0.0031999999191612005
+  },
+  "classifier_on_real_test": {
+    "test_accuracy": 0.9446253776550293,
+    "test_count": 307,
+    "per_class_accuracy": {
+      "airplane": 1.0,
+      "bicycle": 0.9111111164093018,
+      "boat": 0.8461538553237915,
+      "car": 0.9666666388511658,
+      "motorbike": 0.9275362491607666
+    }
+  }
+}

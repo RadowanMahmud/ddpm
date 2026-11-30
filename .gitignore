@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Dataset (re-created by prepare_sysu.py from the public repo)
+sysu-shape-dataset/
+data/
+
+# Model checkpoints (large; ~140-430 MB each)
+*.pt
+*.pt.tmp
+
+# Generated images (thousands of PNGs; report grids are kept in results*/)
+samples/
+samples_*/
+sweep_samples/
+
+# Job and run logs
+*.out
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
